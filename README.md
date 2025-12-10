@@ -14,8 +14,8 @@ graph TD
     end
 
     subgraph Server [Next.js Server]
-        Page[HomePage (Server Component)]
-        Grid[PokemonGrid (Async Component)]
+        Page["HomePage (Server Component)"]
+        Grid["PokemonGrid (Async Component)"]
         Service[Pokemon Service]
         Cache[Data Cache]
     end
@@ -24,7 +24,7 @@ graph TD
         PokeAPI[PokeAPI v2]
     end
 
-    Browser -->|GET /?page=1&type=fire| Page
+    Browser -->|"GET /?page=1&type=fire"| Page
     FilterInteraction -->|Link Navigation| Page
 
     Page -->|Parse Params| Grid
