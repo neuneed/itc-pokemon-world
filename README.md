@@ -1,6 +1,6 @@
 # Pokedex Lite
 
-A streamlined, high-performance Pokémon explorer built with Next.js 15 (App Router).
+A streamlined, high-performance Pokémon explorer built with Next.js 16.0.8 (App Router).
 
 ## 🏗 Architecture
 
