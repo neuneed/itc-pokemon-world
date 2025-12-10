@@ -1,6 +1,8 @@
-# Pokedex Lite
+# ITC Pokemon World
 
 A streamlined, high-performance Pokémon explorer built with Next.js 16.0.8 (App Router).
+
+[Live Preview](https://itc-pokemon-ssr.vercel.app/)
 
 ## 🏗 Architecture
 
@@ -41,8 +43,8 @@ graph TD
 - **Server-Side Rendering (SSR)**: All initial data fetching happens on the server.
 - **Efficient Pagination**: Only fetches the necessary data slice.
 - **Type Filtering**: Supports multi-type intersection filtering.
-- **Optimized Images**: Uses Next.js Image component for lazy loading.
-- **Clean Code**: Strongly typed with TypeScript, separation of concerns.
+- **Optimized Images**: Uses Next.js Image component for lazy loading + add imageset for optimize.
+- **Strongly typed**: Strongly typed with TypeScript, separation of concerns.
 
 ## 🛠 Project Structure
 
